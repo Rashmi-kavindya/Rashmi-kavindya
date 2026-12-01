@@ -4,7 +4,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rashmi-kavindya&label=Profile%20views&color=0e75b6&style=flat" alt="rashmi-kavindya" /> </p>
 
 ### 🧐 About Me:  
-- 🎓 I am **Computer Engineering Undergraduate at the University of Sri Jayewardenepura**  
+- 🎓 I am **Computer Engineering graduate from the University of Sri Jayewardenepura**  
 - 💡 Passionate about **AI/ML Engineering, Software Engineering, and Data Science**  
 - 📫 Reach me at **rashmikavindya40@gmail.com**  
 
