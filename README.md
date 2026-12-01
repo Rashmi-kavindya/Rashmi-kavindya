@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Rashmi Kavindya</h1>
-<h3 align="center">Undergraduate Computer Engineer</h3>
+<h3 align="center">Computer Engineer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rashmi-kavindya&label=Profile%20views&color=0e75b6&style=flat" alt="rashmi-kavindya" /> </p>
 
